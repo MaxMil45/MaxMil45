@@ -25,8 +25,8 @@ Software Engineering Student
 ### About Me
 
 * **Interests:** Exploring new programming languages, gym, fitness, chess, and building software projects.
-* **Currently Learning:** HTML, CSS, SQL, Python, and Dart.
-* **Additional Skills & Experience:** C# (Proficient), SQL (PostgreSQL), JavaScript, PHP, PowerShell, C++, and a year-long industrial software engineering placement working with C# and SQL applications.
+* **Currently Learning:** HTML, CSS, Python, and Dart.
+* **Additional Skills & Experience:** C# and SQL (Proficient, including PostgreSQL), JavaScript, PHP, PowerShell, C++, and a year-long industrial software engineering placement working with C# and SQL applications.
 * **Collaboration:** Looking to contribute to software projects alongside other developers.
 
 ---
